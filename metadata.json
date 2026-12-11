@@ -1,0 +1,6 @@
+{
+  "name": "CAMPUS360 – Suryodaya College of Engineering & Technology",
+  "description": "One Campus. Every Solution. One Smart Platform. Complete Smart Campus Management Ecosystem for Suryodaya College of Engineering & Technology.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
